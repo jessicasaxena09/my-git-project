@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1712">
+  <title>FoodSave | Community food management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard" aria-label="FoodSave dashboard">
+        <span class="brand-mark">f<span>.</span></span>
+        <span class="brand-copy"><b>FoodSave</b><small>COMMUNITY HUB</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-page="inventory"><span class="nav-icon">▦</span>Food inventory</button>
+        <button class="nav-item" data-page="expiry"><span class="nav-icon">◷</span>Expiry management</button>
+        <button class="nav-item" data-page="donations"><span class="nav-icon">♡</span>Donations</button>
+        <button class="nav-item" data-page="requests"><span class="nav-icon">⇄</span>Food requests</button>
+        <button class="nav-item" data-page="ngos"><span class="nav-icon">♧</span>NGO partners</button>
+        <button class="nav-item" data-page="waste"><span class="nav-icon">♻</span>Waste tracking</button>
+        <div class="side-label nav-section-label">INSIGHTS</div>
+        <button class="nav-item" data-page="analytics"><span class="nav-icon">▥</span>Analytics & reports</button>
+        <button class="nav-item" data-page="awareness"><span class="nav-icon">✳</span>Awareness centre</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="impact-mini"><span class="impact-icon">✦</span><div><b id="sidebar-saved">0 kg</b><small>food saved so far</small></div></div>
+        <div class="profile"><div class="avatar">FS</div><div><b>FoodSave Admin</b><small>Community team</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><b id="current-section">Overview</b></div>
+        <div class="top-actions">
+          <span class="today" id="today-label"></span>
+          <button class="icon-button notification-button" data-page="expiry" aria-label="View expiry alerts">♧<i id="alert-count">0</i></button>
+          <div class="top-avatar">FS</div>
+        </div>
+      </header>
+      <section id="page-content" class="page-content" aria-live="polite"></section>
+      <footer class="footer">FoodSave <span>·</span> Small actions, a better tomorrow <span class="demo-note">DEMONSTRATION DATA</span></footer>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
